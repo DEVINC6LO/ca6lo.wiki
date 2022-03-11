@@ -1,1 +1,0 @@
-https://github.com/lyfe00011/whatsapp-bot.wiki.git
